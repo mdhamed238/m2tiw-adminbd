@@ -43,7 +43,7 @@ Pour vous assurer que votre réplication fonctionne correctement, vous essayerez
 
  - Regarder l’état de la réplication dans une [vue système](https://www.postgresql.org/docs/current/monitoring-stats.html#MONITORING-PG-STAT-REPLICATION-VIEW)
  - Modifier des données sur la reine et vérifier la modification de ces données sur la princesse
- - Changer de fichier WAL courant et vérifier le fichier WAL courant sur la princesses (voir [la documentation sur les fonctions d’administration](https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-BACKUP)
+ - Changer de fichier WAL courant et vérifier le fichier WAL courant sur la princesses (voir [la documentation sur les fonctions d’administration](https://www.postgresql.org/docs/current/functions-admin.html#FUNCTIONS-ADMIN-BACKUP))
  - Pour la réplication synchrone, arrêter la princesse et essayer d’écrire sur la reine
 
 ### Vous êtes perdu ?
